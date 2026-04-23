@@ -28,6 +28,14 @@ Users can:
   - Open Graph, Twitter Card, canonical URL.
   - `robots.txt` and `sitemap.xml` via App Router metadata routes.
 
+## Lighthouse Performance Proof
+
+![Lighthouse Score](./public/lighthouse-score.png)
+
+## Live Demo
+
+Vercel URL: https://cmlabs-frontend-parttime-test-nu.vercel.app/
+
 ## Environment Variables
 
 Create `.env` from the example file:
